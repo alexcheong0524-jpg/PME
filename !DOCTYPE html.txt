@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoStruxure™ PME | Schneider Electric Malaysia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed": "#002106",
+                        "on-secondary-fixed-variant": "#474747",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#73fe82",
+                        "on-surface": "#1b1c1c",
+                        "outline": "#6d7b6a",
+                        "inverse-primary": "#54e169",
+                        "secondary-container": "#e4e2e1",
+                        "on-primary": "#ffffff",
+                        "surface": "#fbf9f8",
+                        "tertiary-fixed": "#e2e2e2",
+                        "tertiary": "#5d5f5f",
+                        "outline-variant": "#bccbb7",
+                        "secondary-fixed-dim": "#c8c6c6",
+                        "on-primary-container": "#005218",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "primary": "#006e23",
+                        "secondary": "#5f5e5e",
+                        "surface-container-highest": "#e4e2e2",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-variant": "#e4e2e2",
+                        "primary-fixed-dim": "#54e169",
+                        "surface-container-low": "#f5f3f3",
+                        "inverse-on-surface": "#f2f0f0",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#fbf9f8",
+                        "on-tertiary": "#ffffff",
+                        "surface-tint": "#006e23",
+                        "background": "#fbf9f8",
+                        "surface-dim": "#dbdad9",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "tertiary-container": "#b3b4b4",
+                        "on-error-container": "#93000a",
+                        "on-surface-variant": "#3d4a3b",
+                        "primary-container": "#3dcd58",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#e4e2e1",
+                        "surface-container-high": "#e9e8e7",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#efeded",
+                        "inverse-surface": "#303031",
+                        "on-primary-fixed-variant": "#005319",
+                        "on-background": "#1b1c1c",
+                        "on-secondary-container": "#656464",
+                        "on-tertiary-container": "#444646"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-sm": "8px",
+                        "margin": "32px",
+                        "container-max": "1440px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Public Sans"],
+                        "h2": ["Public Sans"],
+                        "h1": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "h3": ["Public Sans"],
+                        "label-bold": ["Public Sans"],
+                        "label-sm": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "h1": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-bold": ["14px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .zebra-table tr:nth-child(even) { background-color: #f5f3f3; }
+        .industrial-glow { box-shadow: inset 0 0 8px rgba(61, 205, 88, 0.4); }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<nav class="bg-white/95 backdrop-blur-sm sticky top-0 z-50 border-b border-gray-200">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-bold text-slate-900 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="bolt">bolt</span>
+                EcoStruxure™ PME
+            </div>
+<div class="hidden md:flex items-center gap-8 font-['Public_Sans'] text-sm font-semibold tracking-tight">
+<a class="text-[#3dcd58] border-b-2 border-[#3dcd58] pb-1" href="#solutions">Solutions</a>
+<a class="text-slate-600 hover:text-[#3dcd58] transition-colors" href="#features">Features</a>
+<a class="text-slate-600 hover:text-[#3dcd58] transition-colors" href="#value">Value Stack</a>
+<a class="text-slate-600 hover:text-[#3dcd58] transition-colors" href="#faq">FAQ</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden lg:block px-4 py-2 text-slate-600 font-semibold hover:bg-slate-50 transition-all text-sm">Contact Sales</button>
+<a class="bg-primary-container text-on-primary-container px-6 py-2.5 rounded-lg font-bold text-sm hover:opacity-90 transition-all" href="#offer">Request Demo</a>
+<div class="flex gap-2">
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-slate-100" data-icon="language">language</span>
+<span class="material-symbols-outlined cursor-pointer p-2 rounded-full hover:bg-slate-100" data-icon="account_circle">account_circle</span>
+</div>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-white">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row min-h-[819px]">
+<div class="flex-1 flex flex-col justify-center px-8 py-16 md:py-24 z-10">
+<span class="inline-block px-3 py-1 bg-primary/10 text-primary font-bold text-xs uppercase tracking-widest mb-6 rounded-sm">Industrial Power Management</span>
+<h1 class="font-h1 text-h1 text-slate-900 mb-6 leading-tight">
+                        Stop Losing Thousands to Unseen <span class="text-primary">Power Glitches</span> and "Vampire" Energy Costs.
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary mb-8 max-w-xl">
+                        The ultimate power management solution for Malaysia’s Data Centers, Pharma Plants, and Commercial Hubs. Ensure 99.9% uptime with Schneider Electric intelligence.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary text-white px-8 py-4 rounded-lg font-bold text-lg text-center hover:bg-on-primary-fixed-variant transition-all shadow-lg flex items-center justify-center gap-2" href="https://wa.link/cudiq7" target="_blank">
+                            Claim My Free Energy Audit &amp; Proposal Now
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="mt-8 flex items-center gap-4 text-sm font-semibold text-slate-500">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-lg" data-icon="verified">verified</span>ST Regulation Compliant</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-primary text-lg" data-icon="energy_savings_leaf">energy_savings_leaf</span>ESG Ready</span>
+</div>
+</div>
+<div class="flex-1 relative min-h-[400px] md:min-h-full overflow-hidden">
+<div class="absolute inset-0 flex flex-col md:flex-row">
+<!-- Problem Side -->
+<div class="flex-1 bg-slate-200 relative overflow-hidden grayscale group hover:grayscale-0 transition-all duration-700">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Stressed industrial technician looking at a complex, chaotic electrical panel with outdated wiring in a dark factory setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjtR85xEPAid0kODDCCcoVzb8Gp7ThOs1N_UmXo0ShwBbiCTsd0HTh9hLajGvCRCoHranDivlaCEG4EjLUy4u94O54DBdp1sDNcxdRKLhPWV3jcrEq9wIwoQU39-m_GfEWDHWf9QGCJmmk11MOpbOOj7nK4eWpzJvsCR8kKn5-nQ9lmBZNXpsoiPpSNjTKGbu3-fvwlTa-k6_NQesZuZ3_f3SgbsSvmkIvLJ0nhf6M64zy4nfonTi8vQXT7unl9QOdrquOOCVQquxn"/>
+<div class="absolute inset-0 bg-slate-900/40 flex items-end p-8">
+<div class="bg-white/90 backdrop-blur-md p-4 rounded-lg border-l-4 border-error">
+<p class="text-xs font-bold text-error uppercase">Before PME</p>
+<p class="text-slate-900 font-bold">Unreliable Data &amp; Manual Logging</p>
+</div>
+</div>
+</div>
+<!-- Solution Side -->
+<div class="flex-1 bg-primary/10 relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Close-up of a modern high-resolution digital dashboard on a professional tablet showing clean green graphs and energy analytics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcu8jkNIHTtcmniJCOZainjWPl9HsL2WxFZ1giyKVEmnWhJxizvCAV9R2kdogh5hbujdTQOZ543d4S9h1JDkNdLSdHXJ7Bda9iKCPsdr7VHOKGdPZYvTX1yZj5JMIxSwrsIUpZkmq-yHdmuEfiktSfcpr1z8Iwk43PFZy-lcuj55_kmHNqLOCgezvC5Z7oMXmB093_XsyjMBi6S6SQhLclmoHdtGatFwI0pNMaNiDygrrJGQOvr2GPmiCXPE_KJ-Up5iA36JDmF6RM"/>
+<div class="absolute inset-0 bg-primary/20 flex items-end p-8">
+<div class="bg-white/90 backdrop-blur-md p-4 rounded-lg border-l-4 border-primary">
+<p class="text-xs font-bold text-primary uppercase">After PME</p>
+<p class="text-slate-900 font-bold">Real-time Visual Analytics</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Problem Section -->
+<section class="py-24 bg-surface" id="solutions">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 text-slate-900 mb-4">Is Your Facility’s Electrical Reliability Left to Chance?</h2>
+<p class="text-secondary max-w-2xl mx-auto">In mission-critical environments, what you don't see can cost you a fortune in repairs and lost productivity.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Point 1 -->
+<div class="bg-white p-8 border border-gray-200 rounded-none hover:border-primary transition-colors group">
+<div class="w-12 h-12 bg-error/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-error" data-icon="fmd_bad">fmd_bad</span>
+</div>
+<h3 class="font-h3 text-h3 text-slate-900 mb-4">The Silent Killer</h3>
+<p class="text-slate-600 mb-6">Power quality issues like harmonics and transients are frying sensitive equipment. Average repair cost? <span class="font-bold text-slate-900">RM 50k+ per incident.</span></p>
+<div class="flex items-center gap-2 text-error text-sm font-bold uppercase tracking-widest">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+                            High Risk Level
+                        </div>
+</div>
+<!-- Point 2 -->
+<div class="bg-white p-8 border border-gray-200 rounded-none hover:border-primary transition-colors group">
+<div class="w-12 h-12 bg-primary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="policy">policy</span>
+</div>
+<h3 class="font-h3 text-h3 text-slate-900 mb-4">The Compliance Nightmare</h3>
+<p class="text-slate-600 mb-6">Failing to meet Energy Commission (ST) regulations or ESG targets? Avoid heavy penalties and reputational damage through automated reporting.</p>
+<div class="flex items-center gap-2 text-primary text-sm font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-xs" data-icon="check_circle">check_circle</span>
+                            Regulatory Focus
+                        </div>
+</div>
+<!-- Point 3 -->
+<div class="bg-white p-8 border border-gray-200 rounded-none hover:border-primary transition-colors group">
+<div class="w-12 h-12 bg-secondary/10 flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary" data-icon="trending_down">trending_down</span>
+</div>
+<h3 class="font-h3 text-h3 text-slate-900 mb-4">The Bottom-Line Bleed</h3>
+<p class="text-slate-600 mb-6">Vampire loads and inefficient peak usage are siphoning your profits. If you can't measure it, you can't optimize it.</p>
+<div class="flex items-center gap-2 text-secondary text-sm font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-xs" data-icon="visibility_off">visibility_off</span>
+                            Invisible Waste
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Solution Section -->
+<section class="py-24 bg-white" id="features">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1">
+<h2 class="font-h2 text-h2 text-slate-900 mb-6 leading-tight">Meet the Gold Standard in Power Intelligence: <span class="text-primary">EcoStruxure™ PME</span></h2>
+<p class="text-body-lg text-secondary mb-10">Power Monitoring Expert (PME) is the purpose-built platform that turns complex electrical data into actionable facility insights.</p>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-slate-900 text-white flex items-center justify-center">01</div>
+<div>
+<h4 class="text-xl font-bold text-slate-900 mb-2">Root Cause Analysis</h4>
+<p class="text-slate-600">Trace power events back to the source across your entire network to prevent recurring failures.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-slate-900 text-white flex items-center justify-center">02</div>
+<div>
+<h4 class="text-xl font-bold text-slate-900 mb-2">Energy Cost Allocation</h4>
+<p class="text-slate-600">Track and bill energy usage by department, tenant, or specific manufacturing process with precision.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 bg-slate-900 text-white flex items-center justify-center">03</div>
+<div>
+<h4 class="text-xl font-bold text-slate-900 mb-2">Asset Health Optimization</h4>
+<p class="text-slate-600">Predict equipment maintenance needs before they become catastrophic "system-down" events.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-1 relative">
+<div class="bg-slate-900 p-2 rounded-xl shadow-2xl">
+<img class="rounded-lg w-full" data-alt="Detailed close-up of a server room monitoring interface on a large screen displaying complex power distribution data and network topology" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8SHX55LITKjZvj-eYgViFX6VY-NLOtdITVMyPlItxIEp9fP_BHPgA-BUyNYKaI7OKR29Dyqxnbt_shEYXUKJExsULarDhMeg1e2RWtXGnUr9nF2VcabQS0m-QynHmAdtE3bV1AQN9xUhqAjNlhlf-uMrzf66vA9LsGXA3rh5gwM8nYq-XCbXytNfkN_YUFC2ehgKvBsKxGk0-vjv1E7oOX24A6CGfk9NOWIqG-m_6fF43IfEgJW4FT2ENlW721lfBne2xFmvnmVPP"/>
+</div>
+<!-- Status Indicator Overlay -->
+<div class="absolute -bottom-6 -left-6 bg-white p-4 shadow-xl border border-gray-100 hidden md:block">
+<div class="flex items-center gap-3">
+<div class="w-4 h-4 rounded-full bg-primary industrial-glow"></div>
+<div>
+<p class="text-[10px] uppercase font-bold text-slate-400">System Status</p>
+<p class="text-sm font-bold text-slate-900">Optimal Performance</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Proof Section -->
+<section class="py-24 bg-surface border-y border-gray-200">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<h3 class="text-slate-400 font-bold uppercase tracking-widest text-sm mb-4">Trusted by Malaysia’s Mission-Critical Industries</h3>
+<div class="flex flex-wrap justify-center items-center gap-12 opacity-50 grayscale">
+<span class="text-2xl font-black italic">INTEL</span>
+<span class="text-2xl font-black italic">TOP GLOVE</span>
+<span class="text-2xl font-black italic">TENAGA</span>
+<span class="text-2xl font-black italic">PDC</span>
+<span class="text-2xl font-black italic">MAXIS</span>
+</div>
+</div>
+<div class="max-w-4xl mx-auto bg-white p-12 relative">
+<span class="material-symbols-outlined text-6xl text-primary/20 absolute top-8 left-8" data-icon="format_quote">format_quote</span>
+<blockquote class="relative z-10">
+<p class="text-2xl font-medium text-slate-800 mb-8 italic">
+                            "Since implementing PME, our unplanned downtime decreased by 30% in the first year. The ROI was evident within months, especially with the automated ST reporting features."
+                        </p>
+<footer class="flex items-center gap-4">
+<div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-slate-500" data-icon="person">person</span>
+</div>
+<div>
+<p class="font-bold text-slate-900">Facilities Manager</p>
+<p class="text-slate-500 text-sm">Semiconductor Manufacturing Plant, Penang</p>
+</div>
+</footer>
+</blockquote>
+</div>
+</div>
+</section>
+<!-- Offer Stack (The "Industrial Energy Success Bundle") -->
+<section class="py-24 bg-white" id="value">
+<div class="max-w-7xl mx-auto px-8">
+<div class="bg-slate-900 text-white p-12 md:p-20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/20 blur-3xl rounded-full -mr-32 -mt-32"></div>
+<div class="relative z-10 text-center mb-16">
+<h2 class="font-h2 text-h2 mb-4">Secure our Industrial Energy Success Bundle</h2>
+<p class="text-slate-400">Exclusive for Malaysian Facility Managers &amp; Power Engineers</p>
+</div>
+<div class="max-w-3xl mx-auto space-y-4 mb-16">
+<div class="flex justify-between items-center p-4 border-b border-slate-800">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+<span>Comprehensive PME System Demo</span>
+</div>
+<span class="font-bold text-slate-500">Value: RM 2,000</span>
+</div>
+<div class="flex justify-between items-center p-4 border-b border-slate-800">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+<span>Professional On-Site Energy Audit</span>
+</div>
+<span class="font-bold text-slate-500">Value: RM 3,500</span>
+</div>
+<div class="flex justify-between items-center p-4 border-b border-slate-800">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+<span>Customized ROI &amp; Savings Proposal</span>
+</div>
+<span class="font-bold text-slate-500">Value: RM 1,500</span>
+</div>
+<div class="flex justify-between items-center p-4 border-b border-slate-800">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="check_circle">check_circle</span>
+<span>Expert Engineering Consultation</span>
+</div>
+<span class="font-bold text-primary">Invaluable</span>
+</div>
+<div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="text-left">
+<p class="text-slate-400 line-through">Total Value: RM 7,000+</p>
+<p class="text-4xl md:text-5xl font-black text-primary">Today’s Price: RM 0</p>
+<p class="text-sm font-bold text-error mt-2 flex items-center gap-2">
+<span class="material-symbols-outlined text-xs" data-icon="alarm">alarm</span>
+                                    Only 2 slots remaining for Klang Valley/Northern region
+                                </p>
+</div>
+<a class="bg-primary text-white px-10 py-5 rounded-none font-black text-xl hover:bg-on-primary-fixed-variant transition-all hover:-translate-y-1 shadow-2xl uppercase tracking-wider" href="https://wa.link/cudiq7" target="_blank">
+                                Secure My Free On-Site Audit
+                            </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Form/Offer Submission -->
+<section class="py-24 bg-surface" id="offer">
+<div class="max-w-3xl mx-auto px-8">
+<div class="bg-white p-12 border border-gray-200 shadow-sm">
+<h3 class="font-h2 text-h2 text-center text-slate-900 mb-8">Claim Your Free Audit</h3>
+<form class="space-y-6" onsubmit="return false;">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700">Full Name</label>
+<input class="w-full border-gray-200 focus:border-primary focus:ring-0 rounded-none p-3" placeholder="Mohd Azlan" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700">Work Email</label>
+<input class="w-full border-gray-200 focus:border-primary focus:ring-0 rounded-none p-3" placeholder="azlan@company.com.my" required="" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700">Company Name</label>
+<input class="w-full border-gray-200 focus:border-primary focus:ring-0 rounded-none p-3" placeholder="Schneider Partner SDN BHD" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-slate-700">Facility Type</label>
+<select class="w-full border-gray-200 focus:border-primary focus:ring-0 rounded-none p-3">
+<option>Data Center</option>
+<option>Pharmaceutical Plant</option>
+<option>Manufacturing Facility</option>
+<option>Commercial Office Hub</option>
+<option>Other</option>
+</select>
+</div>
+<button class="w-full bg-slate-900 text-white py-4 font-bold text-lg hover:bg-black transition-all" type="submit">Submit My Application</button>
+</form>
+<p class="text-center text-slate-400 text-xs mt-6">By submitting, you agree to Schneider Electric's data privacy policy. Our expert will contact you within 24 hours.</p>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-24 bg-white" id="faq">
+<div class="max-w-4xl mx-auto px-8">
+<h2 class="font-h2 text-h2 text-center mb-12">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="group border border-gray-200 p-6 bg-surface-container-lowest open:bg-white transition-all">
+<summary class="list-none flex justify-between items-center cursor-pointer font-bold text-slate-900">
+                            Does EcoStruxure PME work with 3rd-party hardware/meters?
+                            <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-4 text-slate-600">
+                            Yes, PME is designed with an open architecture. While it works best with Schneider Electric PowerLogic meters, it can integrate data from any 3rd-party Modbus, BACnet, or SNMP enabled devices.
+                        </div>
+</details>
+<details class="group border border-gray-200 p-6 bg-surface-container-lowest open:bg-white transition-all">
+<summary class="list-none flex justify-between items-center cursor-pointer font-bold text-slate-900">
+                            How long does the Free On-Site Energy Audit take?
+                            <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-4 text-slate-600">
+                            A typical preliminary audit takes 2-4 hours on-site, depending on the size of your facility. Our engineers will need access to your main switchboard and distribution boards.
+                        </div>
+</details>
+<details class="group border border-gray-200 p-6 bg-surface-container-lowest open:bg-white transition-all">
+<summary class="list-none flex justify-between items-center cursor-pointer font-bold text-slate-900">
+                            Can PME generate reports for ESG and ST compliance automatically?
+                            <span class="material-symbols-outlined group-open:rotate-180 transition-transform" data-icon="expand_more">expand_more</span>
+</summary>
+<div class="mt-4 text-slate-600">
+                            Absolutely. PME includes built-in reporting templates specifically designed for regulatory compliance, including Energy Management System (EnMS) requirements and carbon footprint tracking for ESG disclosures.
+                        </div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-200">
+<div class="w-full px-8 py-12 grid grid-cols-1 md:grid-cols-2 items-center gap-8 max-w-7xl mx-auto">
+<div>
+<div class="text-lg font-black text-slate-900 mb-4">Schneider Electric Malaysia</div>
+<p class="text-xs uppercase tracking-widest font-medium text-slate-500 mb-6">
+                    © 2024 Schneider Electric. All Rights Reserved. Operational Reliability Guaranteed.
+                </p>
+<div class="flex gap-4 flex-wrap">
+<a class="text-slate-500 hover:text-slate-900 text-xs uppercase tracking-widest font-medium transition-all underline" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-slate-900 text-xs uppercase tracking-widest font-medium transition-all underline" href="#">Cookie Policy</a>
+<a class="text-slate-500 hover:text-slate-900 text-xs uppercase tracking-widest font-medium transition-all underline" href="#">Global Support</a>
+</div>
+</div>
+<div class="md:text-right space-y-4">
+<div class="flex flex-wrap md:justify-end gap-6 text-xs uppercase tracking-widest font-medium">
+<a class="text-slate-500 hover:text-[#3dcd58]" href="#">Resource Library</a>
+<a class="text-slate-500 hover:text-[#3dcd58]" href="#">Technical Documentation</a>
+</div>
+<div class="flex md:justify-end gap-4">
+<span class="material-symbols-outlined p-2 border border-gray-200 cursor-pointer hover:bg-slate-50" data-icon="share">share</span>
+<span class="material-symbols-outlined p-2 border border-gray-200 cursor-pointer hover:bg-slate-50" data-icon="mail">mail</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
